@@ -1,0 +1,37 @@
+{
+  "judul": "Dataset Transaksi Tiket Event Budaya Bali",
+  "deskripsi": "Dataset transaksi pembelian tiket dan ulasan pengunjung pada berbagai event budaya di Bali.",
+  "versi": "1.0.1",
+  "penanggung_jawab": {
+    "yustina dhambo": "I Made Mahasiswa",
+    "2501010337": "2401010001",
+    "estyndhambo566@gmail.com": "mahasiswa@instiki.ac.id"
+  },
+  "institusi": "INSTIKI - Program Studi Informatika",
+  "sumber_data": [
+    {
+      "nama": "Data Praktikum BIFP-243 (event_budaya_bersih.xlsx)",
+      "url": "https://instiki.ac.id",
+      "metode": "ekstraksi file Excel praktikum",
+      "lisensi": "CC BY 4.0"
+    }
+  ],
+  "periode_cakupan": {
+    "mulai": "2026-01-03",
+    "selesai": "2026-11-06"
+  },
+  "jumlah_record": 150,
+  "jumlah_kolom": 10,
+  "format_berkas": [
+    "csv"
+  ],
+  "lisensi_dataset": "CC BY-NC 4.0",
+  "berisi_data_pribadi": false,
+  "tindakan_privasi": "Dataset tidak memuat nama lengkap, NIK, maupun kontak pribadi pembeli tiket.",
+  "batasan_penggunaan": "Data contoh praktikum; beberapa tanggal dan kategori pada v1.0.0 memiliki variasi kapitalisasi.",
+  "waktu_pembuatan": "2026-12-24T01:35:07",
+  "berkas": "data/processed/dataset_event_budaya_v1.0.1.csv",
+  "checksum_sha256": "53024e3b3531ce6a8cb43398f2cb676cd137c0b08eb7a9aa0f8db394204070ea",
+  "data_dictionary": "docs/data_dictionary.csv",
+  "cara_sitasi": "I Made Mahasiswa (2026). Dataset Transaksi Tiket Event Budaya Bali, versi 1.0.1. INSTIKI."
+}
